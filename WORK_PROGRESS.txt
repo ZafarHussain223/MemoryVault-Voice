@@ -1,11 +1,11 @@
 MemoryVault Voice - submission status
-Updated: 2026-11-27
+Updated: 2026-11-28
 
-Ready locally:
+Ready:
 - React frontend and FastAPI backend with bundled searchable sample study packs.
+- Public GitHub repository: https://github.com/ZafarHussain223/MemoryVault-Voice
 - Docker Compose publishes the app on port 3000 and runs without an .env file or secret key.
 - .env.example documents optional PORT and HOST values.
-- README documents startup, features, speech-service limits and current demo scope.
 - Six-slide, text-readable pitch deck in PITCH_DECK.pdf; source text in PITCH_DECK.md.
 - More than 300 lines of project source code.
 
@@ -15,7 +15,7 @@ Verification completed:
 - Backend loaded all five sample documents and indexed 27 passages.
 - Backend query checks returned a cited transformer passage, preserved a Hinglish follow-up topic, and returned no sources for missing material.
 - PDF rendered and was visually inspected at six pages.
+- GitHub main branch shows the app source, Docker setup, README, and pitch deck.
 
-Host limitations:
+Host limitation:
 - Docker is not installed here, so docker compose up --build and the exposed port could not be exercised on this host.
-- Public GitHub publication requires a connected GitHub account and repository; no GitHub publishing tool or repository was supplied for this workspace.
