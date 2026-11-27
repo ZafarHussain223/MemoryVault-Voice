@@ -1,0 +1,34 @@
+{
+  "id": "programming",
+  "title": "Programming Fundamentals with C/Python",
+  "subject": "Programming",
+  "unit": 1,
+  "topics": ["Variables and Data Types", "Control Flow", "Arrays and Strings", "Functions", "Recursion and Sorting"],
+  "pages": [
+    {
+      "page": 1,
+      "section": "Variables and Data Types",
+      "content": "A variable is a named storage location in memory that holds a value which can be changed during program execution. In C, variables must be declared before use with a specific data type: int age = 20; float gpa = 8.5; char grade = 'A'; double pi = 3.14159265. The basic data types in C are: int (4 bytes, range -2³¹ to 2³¹-1), float (4 bytes, ~6 decimal digits precision), double (8 bytes, ~15 digits precision), char (1 byte, single character or ASCII value 0-127). Modifiers include short (2 bytes), long (8 bytes), signed/unsigned. In Python, variables are dynamically typed — no declaration needed: age = 20, name = 'Rahul', gpa = 8.5, is_pass = True. Python data types include int (arbitrary precision), float (64-bit), str (Unicode string), bool (True/False), list, tuple, dict, set. Type conversion: int('42') = 42, str(3.14) = '3.14', float(5) = 5.0. Constants in C use #define PI 3.14159 or const float PI = 3.14159f. In Python, constants are conventionally named in ALL_CAPS: PI = 3.14159. Variable naming rules: must start with a letter or underscore, case-sensitive, no keywords allowed."
+    },
+    {
+      "page": 2,
+      "section": "Control Flow: Conditionals and Loops",
+      "content": "Control flow statements determine the order in which code is executed. Conditional statements: In C, if(condition) { } else if(condition) { } else { }. In Python, if condition: ... elif condition: ... else: ... (uses indentation instead of braces). The switch-case in C provides multi-way branching: switch(choice) { case 1: ...; break; case 2: ...; break; default: ...; }. Python uses match-case (3.10+). Loops repeat a block of code: The for loop in C: for(int i = 0; i < n; i++) { }. In Python: for i in range(n): or for item in list:. The while loop: while(condition) { } in both languages. The do-while loop in C: do { } while(condition); executes at least once. Loop control: break exits the loop immediately, continue skips to the next iteration. Nested loops: for(i=0; i<rows; i++) { for(j=0; j<cols; j++) { } } — the inner loop completes fully for each outer iteration. Time complexity of nested loops is O(n²). Example: Print a multiplication table using nested for loops — for i in range(1,11): for j in range(1,11): print(f'{i*j:4d}', end='')."
+    },
+    {
+      "page": 3,
+      "section": "Arrays and Strings",
+      "content": "An array is a collection of elements of the same data type stored in contiguous memory locations. In C: int marks[5] = {85, 90, 78, 92, 88}; Access elements by index (0-based): marks[0] = 85, marks[4] = 88. Array size is fixed at compile time. Traversal: for(int i = 0; i < 5; i++) printf('%d ', marks[i]);. In Python, lists serve as dynamic arrays: marks = [85, 90, 78, 92, 88]. Lists support append(), pop(), insert(), remove(), sort(), reverse(), slicing marks[1:3] = [90, 78]. Two-dimensional arrays in C: int matrix[3][3] = {{1,2,3},{4,5,6},{7,8,9}}. Access: matrix[row][col]. In Python: matrix = [[1,2,3],[4,5,6],[7,8,9]]. Strings in C are null-terminated character arrays: char name[] = 'Hello'; (stored as H,e,l,l,o,\\0). String functions: strlen(s) returns length, strcpy(dest, src) copies, strcmp(s1, s2) compares (returns 0 if equal), strcat(dest, src) concatenates. In Python, strings are immutable objects: name = 'Hello'. Operations: len(name), name.upper(), name.lower(), name.split(), name.find('ll'), 'Hello' + ' World', f-strings: f'Score: {marks[0]}'."
+    },
+    {
+      "page": 4,
+      "section": "Functions",
+      "content": "A function is a reusable block of code that performs a specific task. Functions promote modularity, code reuse, and readability. In C, a function has: return_type function_name(parameters) { body; return value; }. Example: int add(int a, int b) { return a + b; } called as int sum = add(5, 3);. Function prototype (declaration) must appear before use: int add(int, int); In Python: def add(a, b): return a + b, called as sum = add(5, 3). Parameters: Pass by value in C — the function gets a copy, changes don't affect the original. Pass by reference using pointers: void swap(int *a, int *b) { int temp = *a; *a = *b; *b = temp; }. In Python, mutable objects (lists, dicts) are passed by reference, immutable objects (int, str, tuple) by value. Scope: Local variables exist only inside the function. Global variables are accessible everywhere — declared outside all functions in C, or using the global keyword in Python. Default parameters in Python: def greet(name, msg='Hello'): return f'{msg}, {name}!'. Variable-length arguments: def total(*args): return sum(args). Lambda functions in Python: square = lambda x: x**2."
+    },
+    {
+      "page": 5,
+      "section": "Recursion and Basic Sorting",
+      "content": "Recursion is a technique where a function calls itself to solve a problem by breaking it into smaller subproblems. Every recursive function must have: (1) a base case that stops recursion, and (2) a recursive case that reduces the problem. Example — Factorial: int factorial(int n) { if(n <= 1) return 1; return n * factorial(n-1); }. For n=5: 5×4×3×2×1 = 120. The call stack stores each function call's local variables. Too many recursive calls cause stack overflow. Tail recursion optimization: make the recursive call the last operation. Fibonacci sequence: fib(n) = fib(n-1) + fib(n-2), with base cases fib(0)=0, fib(1)=1. Naive recursion has O(2ⁿ) complexity; use memoization or dynamic programming for O(n). Bubble Sort is a simple comparison-based sorting algorithm: repeatedly compare adjacent elements and swap if they are in the wrong order. def bubble_sort(arr): n = len(arr); for i in range(n-1): for j in range(n-1-i): if arr[j] > arr[j+1]: arr[j], arr[j+1] = arr[j+1], arr[j]. Time complexity: O(n²) worst and average case, O(n) best case (already sorted with optimized version). Space complexity: O(1) — in-place sorting. Bubble sort is stable (preserves relative order of equal elements) but inefficient for large datasets."
+    }
+  ]
+}

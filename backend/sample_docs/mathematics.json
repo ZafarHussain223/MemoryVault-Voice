@@ -1,0 +1,34 @@
+{
+  "id": "mathematics",
+  "title": "Engineering Mathematics — Calculus & Linear Algebra",
+  "subject": "Mathematics",
+  "unit": 1,
+  "topics": ["Limits and Continuity", "Differentiation", "Integration", "Matrices", "Differential Equations"],
+  "pages": [
+    {
+      "page": 1,
+      "section": "Limits and Continuity",
+      "content": "A limit describes the value that a function approaches as the input approaches a specified value. Formally, lim(x→a) f(x) = L means for every ε > 0, there exists δ > 0 such that |f(x) - L| < ε whenever 0 < |x - a| < δ. Important limit results: lim(x→0) sin(x)/x = 1, lim(x→0) (1-cos x)/x = 0, lim(x→∞) (1 + 1/n)ⁿ = e ≈ 2.71828, lim(x→0) (eˣ - 1)/x = 1, lim(x→0) ln(1+x)/x = 1. L'Hôpital's Rule: if lim f(x)/g(x) gives 0/0 or ∞/∞, then lim f(x)/g(x) = lim f'(x)/g'(x). Example: lim(x→0) sin(x)/x = lim(x→0) cos(x)/1 = 1. A function f(x) is continuous at x = a if: (1) f(a) is defined, (2) lim(x→a) f(x) exists, and (3) lim(x→a) f(x) = f(a). Types of discontinuity: removable (hole — limit exists but f(a) is different), jump (left and right limits differ), and infinite (function goes to ±∞). Continuous functions on closed intervals satisfy the Intermediate Value Theorem: if f is continuous on [a,b] and k is between f(a) and f(b), then there exists c in (a,b) where f(c) = k."
+    },
+    {
+      "page": 2,
+      "section": "Differentiation Rules",
+      "content": "The derivative of a function f(x) gives the instantaneous rate of change: f'(x) = lim(h→0) [f(x+h) - f(x)]/h. Geometrically, it represents the slope of the tangent line at a point. Basic differentiation rules: Power Rule: d/dx(xⁿ) = nxⁿ⁻¹. Example: d/dx(x⁵) = 5x⁴. Constant Rule: d/dx(c) = 0. Sum Rule: d/dx[f(x) + g(x)] = f'(x) + g'(x). Product Rule: d/dx[f(x)·g(x)] = f'(x)·g(x) + f(x)·g'(x). Example: d/dx[x² sin(x)] = 2x sin(x) + x² cos(x). Quotient Rule: d/dx[f(x)/g(x)] = [f'(x)·g(x) - f(x)·g'(x)] / [g(x)]². Chain Rule: d/dx[f(g(x))] = f'(g(x)) · g'(x). Example: d/dx[sin(3x²)] = cos(3x²) · 6x. Standard derivatives: d/dx(sin x) = cos x, d/dx(cos x) = -sin x, d/dx(tan x) = sec²x, d/dx(eˣ) = eˣ, d/dx(ln x) = 1/x, d/dx(aˣ) = aˣ ln(a). Applications: finding maxima and minima (set f'(x) = 0, check f''(x) for concavity), velocity v = ds/dt, acceleration a = dv/dt = d²s/dt²."
+    },
+    {
+      "page": 3,
+      "section": "Integration Techniques",
+      "content": "Integration is the reverse process of differentiation. The indefinite integral ∫f(x)dx = F(x) + C, where F'(x) = f(x) and C is the constant of integration. The definite integral ∫[a to b] f(x)dx gives the area under the curve from x=a to x=b. Basic integrals: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ -1), ∫1/x dx = ln|x| + C, ∫eˣ dx = eˣ + C, ∫sin x dx = -cos x + C, ∫cos x dx = sin x + C, ∫sec²x dx = tan x + C. Integration by Substitution: Used when the integrand contains a composite function. Let u = g(x), then du = g'(x)dx. Example: ∫2x·cos(x²)dx. Let u = x², du = 2x dx, so ∫cos(u)du = sin(u) + C = sin(x²) + C. Integration by Parts: ∫u dv = uv - ∫v du (LIATE rule for choosing u: Logarithmic, Inverse trig, Algebraic, Trigonometric, Exponential). Example: ∫x·eˣ dx. Let u = x, dv = eˣdx. Then du = dx, v = eˣ. Result: xeˣ - ∫eˣdx = xeˣ - eˣ + C = eˣ(x-1) + C. The Fundamental Theorem of Calculus: d/dx ∫[a to x] f(t)dt = f(x), connecting differentiation and integration."
+    },
+    {
+      "page": 4,
+      "section": "Matrices and Determinants",
+      "content": "A matrix is a rectangular array of numbers arranged in rows and columns. An m×n matrix has m rows and n columns. Matrix operations: Addition — A + B (same dimensions, add corresponding elements). Scalar multiplication — cA (multiply every element by c). Matrix multiplication — if A is m×p and B is p×n, then C = AB is m×n where C_ij = Σ(k=1 to p) A_ik × B_kj. Matrix multiplication is NOT commutative: AB ≠ BA in general. Special matrices: Identity matrix I (1s on diagonal, 0s elsewhere, AI = IA = A), Zero matrix, Transpose Aᵀ (rows become columns), Symmetric (A = Aᵀ). The determinant of a 2×2 matrix [[a,b],[c,d]] is det = ad - bc. For a 3×3 matrix, expand along the first row using cofactors: det(A) = a₁₁C₁₁ + a₁₂C₁₂ + a₁₃C₁₃, where cofactor C_ij = (-1)^(i+j) × M_ij (minor). Properties: det(AB) = det(A)·det(B), det(Aᵀ) = det(A), if any row/column is all zeros then det = 0, swapping two rows changes the sign. The inverse A⁻¹ exists only if det(A) ≠ 0 (non-singular). A⁻¹ = adj(A)/det(A). To solve AX = B: X = A⁻¹B. Cramer's Rule: x_i = det(A_i)/det(A), where A_i replaces the i-th column with B."
+    },
+    {
+      "page": 5,
+      "section": "First-Order Differential Equations",
+      "content": "A differential equation (DE) relates a function with its derivatives. Order is the highest derivative present. A first-order DE has the form dy/dx = f(x, y). Separable equations: If dy/dx = g(x)h(y), then ∫dy/h(y) = ∫g(x)dx + C. Example: dy/dx = xy. Separating: ∫dy/y = ∫x dx → ln|y| = x²/2 + C → y = Ae^(x²/2). Linear first-order DE: dy/dx + P(x)y = Q(x). Solution using Integrating Factor μ(x) = e^(∫P(x)dx). The solution is y·μ(x) = ∫Q(x)·μ(x)dx + C. Example: dy/dx + 2y = 4x. Here P = 2, so μ = e^(2x). Then y·e^(2x) = ∫4x·e^(2x)dx = 2xe^(2x) - e^(2x) + C. So y = 2x - 1 + Ce^(-2x). Exact equations: M(x,y)dx + N(x,y)dy = 0 is exact if ∂M/∂y = ∂N/∂x. The solution F(x,y) = C where ∂F/∂x = M and ∂F/∂y = N. Applications: Newton's law of cooling dT/dt = -k(T - Tₐ), RC circuit equation RC(dv/dt) + v = V₀ with solution v(t) = V₀(1 - e^(-t/RC)), population growth dP/dt = kP giving P = P₀e^(kt), radioactive decay."
+    }
+  ]
+}

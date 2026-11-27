@@ -1,0 +1,21 @@
+MemoryVault Voice - submission status
+Updated: 2026-11-27
+
+Ready locally:
+- React frontend and FastAPI backend with bundled searchable sample study packs.
+- Docker Compose publishes the app on port 3000 and runs without an .env file or secret key.
+- .env.example documents optional PORT and HOST values.
+- README documents startup, features, speech-service limits and current demo scope.
+- Six-slide, text-readable pitch deck in PITCH_DECK.pdf; source text in PITCH_DECK.md.
+- More than 300 lines of project source code.
+
+Verification completed:
+- Frontend production build passes with Vite 7.3.8.
+- npm dependency audit reported zero vulnerabilities after dependency updates.
+- Backend loaded all five sample documents and indexed 27 passages.
+- Backend query checks returned a cited transformer passage, preserved a Hinglish follow-up topic, and returned no sources for missing material.
+- PDF rendered and was visually inspected at six pages.
+
+Host limitations:
+- Docker is not installed here, so docker compose up --build and the exposed port could not be exercised on this host.
+- Public GitHub publication requires a connected GitHub account and repository; no GitHub publishing tool or repository was supplied for this workspace.

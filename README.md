@@ -53,4 +53,3 @@ Open http://localhost:5173. Vite proxies `/api` to the backend at `http://localh
 ## Scope
 
 This hackathon demo searches the bundled JSON study packs. It does not yet ingest user PDFs or use vector databases, cloud LLMs or cloud transcription. Browser speech services may send audio to a browser vendor's service; review the browser's current speech privacy behavior before using sensitive recordings.
-

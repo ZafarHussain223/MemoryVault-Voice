@@ -1,0 +1,39 @@
+{
+  "id": "ee_unit1",
+  "title": "Electrical Engineering — Unit 1: Basic Concepts",
+  "subject": "Electrical Engineering",
+  "unit": 1,
+  "topics": ["Ohm's Law", "Kirchhoff's Current Law", "Kirchhoff's Voltage Law", "Resistance", "Series and Parallel Circuits", "Power"],
+  "pages": [
+    {
+      "page": 1,
+      "section": "Ohm's Law",
+      "content": "Ohm's Law is the most fundamental relationship in electrical engineering. It states that the voltage V across a conductor is directly proportional to the current I flowing through it, provided the temperature remains constant. Mathematically, V = IR, where R is the resistance measured in Ohms (Ω). This can be rearranged as I = V/R to find the current when voltage and resistance are known, or R = V/I to find resistance. For example, if a 12V battery is connected across a 4Ω resistor, the current flowing through the circuit is I = 12/4 = 3A. The power dissipated can be calculated using P = VI = 12 × 3 = 36W. Ohm's Law applies to linear or ohmic conductors where resistance remains constant regardless of the applied voltage. Materials like metals at constant temperature follow Ohm's Law. Non-ohmic devices such as diodes, transistors, and thermistors do not follow a linear V-I relationship. The concept of conductance G is the reciprocal of resistance: G = 1/R, measured in Siemens (S). Ohm's Law forms the basis for analyzing all electrical circuits, from simple resistive networks to complex power distribution systems."
+    },
+    {
+      "page": 2,
+      "section": "Kirchhoff's Current Law (KCL)",
+      "content": "Kirchhoff's Current Law (KCL), also known as Kirchhoff's first law or the junction rule, states that the algebraic sum of all currents entering and leaving a node (junction) in an electrical circuit is zero. Mathematically, ΣI = 0 at any node, or equivalently, the sum of currents entering a node equals the sum of currents leaving it. This law is based on the principle of conservation of electric charge — charge cannot accumulate at a node. For example, consider a node where three branches meet. If currents I₁ = 5A and I₂ = 3A flow into the node, and I₃ flows out, then by KCL: I₁ + I₂ - I₃ = 0, giving I₃ = 8A. KCL is essential for nodal analysis of circuits. In nodal analysis, we select a reference node (ground), assign voltage variables to other nodes, and write KCL equations at each non-reference node. This technique is particularly useful for circuits with multiple current sources and parallel elements. KCL also applies to any closed boundary or surface — the net current entering any closed surface is zero in steady state."
+    },
+    {
+      "page": 3,
+      "section": "Kirchhoff's Voltage Law (KVL)",
+      "content": "Kirchhoff's Voltage Law (KVL), also known as Kirchhoff's second law or the loop rule, states that the algebraic sum of all voltages around any closed loop in a circuit is zero. Mathematically, ΣV = 0 around any closed loop. This law is based on the conservation of energy — a charge moving around a closed loop must gain as much energy as it loses. When traversing a loop, voltage rises (through sources from - to +) are positive and voltage drops (through resistors in the direction of current) are negative. For example, in a series circuit with a 10V battery, a 3Ω resistor and a 2Ω resistor carrying current I: 10 - 3I - 2I = 0, so 5I = 10, giving I = 2A. The voltage drop across the 3Ω resistor is V₁ = 3 × 2 = 6V and across the 2Ω resistor is V₂ = 2 × 2 = 4V. We can verify: 10 - 6 - 4 = 0. KVL is the foundation of mesh analysis, where we assign mesh currents to independent loops and write KVL equations for each mesh. For a circuit with b branches and n nodes, the number of independent KVL equations is b - n + 1."
+    },
+    {
+      "page": 4,
+      "section": "Resistance and Resistivity",
+      "content": "Resistance is the opposition to the flow of electric current in a conductor, measured in Ohms (Ω). The resistance of a conductor depends on its material, length, cross-sectional area, and temperature. The relationship is R = ρL/A, where ρ (rho) is the resistivity of the material in Ω·m, L is the length in meters, and A is the cross-sectional area in m². Resistivity is an intrinsic property of a material: copper has ρ = 1.68 × 10⁻⁸ Ω·m (excellent conductor), while rubber has ρ ≈ 10¹³ Ω·m (insulator). Temperature affects resistance: for most metals, R_T = R₀(1 + α(T - T₀)), where α is the temperature coefficient of resistance. For copper, α ≈ 0.00393 /°C, meaning resistance increases with temperature. Superconductors have zero resistance below a critical temperature. Practical resistors come in standard values (E12, E24 series) and are color-coded: the first two bands indicate significant digits, the third band is the multiplier, and the fourth band indicates tolerance (gold = ±5%, silver = ±10%)."
+    },
+    {
+      "page": 5,
+      "section": "Series and Parallel Circuits",
+      "content": "In a series circuit, components are connected end-to-end, forming a single path for current flow. The same current flows through all components: I = I₁ = I₂ = I₃. The total resistance is the sum of individual resistances: R_total = R₁ + R₂ + R₃ + ... For example, three resistors of 2Ω, 3Ω, and 5Ω in series give R_total = 10Ω. The voltage divides among components proportionally to their resistance: V_k = IR_k, so the voltage divider formula gives V_k = V_total × (R_k / R_total). In a parallel circuit, components are connected across the same two nodes, sharing the same voltage: V = V₁ = V₂ = V₃. The total resistance satisfies 1/R_total = 1/R₁ + 1/R₂ + 1/R₃ + ... For two resistors in parallel: R_total = (R₁ × R₂)/(R₁ + R₂). For example, 6Ω and 3Ω in parallel give R_total = (6×3)/(6+3) = 2Ω. Current divides inversely proportional to resistance: I_k = I_total × (R_total / R_k). Series-parallel combinations are analyzed by simplifying parallel groups first, then adding series resistances."
+    },
+    {
+      "page": 6,
+      "section": "Electrical Power and Energy",
+      "content": "Electrical power is the rate at which electrical energy is converted to other forms (heat, light, mechanical). Power P is measured in Watts (W) and calculated as P = VI, where V is voltage and I is current. Using Ohm's Law, power can also be expressed as P = I²R (useful when current is known) or P = V²/R (useful when voltage is known). For example, a 100W light bulb connected to 220V mains draws I = P/V = 100/220 = 0.45A and has resistance R = V²/P = 220²/100 = 484Ω. Electrical energy is power consumed over time: E = Pt, measured in Joules (J) or kilowatt-hours (kWh) for billing purposes. 1 kWh = 3.6 × 10⁶ J. If a 2kW heater runs for 3 hours, it consumes E = 2 × 3 = 6 kWh of energy. Maximum power transfer theorem states that maximum power is delivered to a load when the load resistance equals the source's internal resistance: R_load = R_source. Under this condition, the efficiency is 50% and maximum power P_max = V²/(4R_source). This theorem is crucial in communication circuits and impedance matching."
+    }
+  ]
+}

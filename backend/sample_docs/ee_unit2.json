@@ -1,0 +1,34 @@
+{
+  "id": "ee_unit2",
+  "title": "Electrical Engineering — Unit 2: AC Circuits",
+  "subject": "Electrical Engineering",
+  "unit": 2,
+  "topics": ["AC Fundamentals", "Phasor Representation", "Impedance", "RLC Circuits", "Resonance"],
+  "pages": [
+    {
+      "page": 1,
+      "section": "AC Fundamentals",
+      "content": "Alternating Current (AC) is an electric current that periodically reverses direction, unlike Direct Current (DC) which flows in one direction only. An AC waveform is typically sinusoidal: v(t) = V_peak × sin(2πft + φ), where V_peak is the maximum amplitude, f is the frequency in Hertz (Hz), and φ is the phase angle. The time period T = 1/f is the time for one complete cycle. In India, the standard AC frequency is 50 Hz with a period of 20 ms. The angular frequency ω = 2πf is measured in radians per second. Key AC measurements include: Peak value (V_peak) — the maximum instantaneous value; Peak-to-peak value (V_pp) = 2 × V_peak; RMS (Root Mean Square) value V_rms = V_peak / √2 ≈ 0.707 × V_peak — this is the effective value that produces the same heating as an equivalent DC. For Indian 220V mains, V_peak = 220√2 ≈ 311V. Average value V_avg = (2/π) × V_peak ≈ 0.637 × V_peak for a half cycle. The form factor = V_rms / V_avg = 1.11 for a sinusoid. The crest factor = V_peak / V_rms = √2 ≈ 1.414."
+    },
+    {
+      "page": 2,
+      "section": "Phasor Representation",
+      "content": "Phasors provide a powerful method to analyze AC circuits by representing sinusoidal quantities as rotating vectors in the complex plane. A sinusoidal voltage v(t) = V_peak × sin(ωt + φ) is represented as phasor V = V_rms ∠φ, where V_rms is the magnitude and φ is the phase angle. Using Euler's formula, the phasor can be written in rectangular form as V = V_rms(cos φ + j sin φ). This converts differential equations to algebraic equations, making AC analysis much simpler. In a purely resistive circuit, voltage and current are in phase (φ = 0°). In a purely inductive circuit, voltage leads current by 90° (V = jωLI). In a purely capacitive circuit, voltage lags current by 90° (V = I/(jωC) = -jI/(ωC)). Phasor diagrams visually show the magnitude and phase relationships between voltages and currents. When adding phasors, we add their rectangular components: (a + jb) + (c + jd) = (a+c) + j(b+d). The impedance triangle relates resistance R, reactance X, and impedance Z geometrically."
+    },
+    {
+      "page": 3,
+      "section": "Impedance",
+      "content": "Impedance Z is the total opposition to current flow in an AC circuit, combining resistance and reactance. Z = R + jX, where R is resistance (real part) and X is reactance (imaginary part). The magnitude |Z| = √(R² + X²) and phase angle θ = arctan(X/R). Inductive reactance X_L = ωL = 2πfL (positive, measured in Ohms) increases with frequency — an inductor blocks high frequencies. Capacitive reactance X_C = 1/(ωC) = 1/(2πfC) (negative when used as -jX_C) decreases with frequency — a capacitor blocks low frequencies and passes high frequencies. For a series RLC circuit: Z = R + j(X_L - X_C) = R + j(ωL - 1/(ωC)). The circuit is inductive when X_L > X_C (current lags voltage), capacitive when X_C > X_L (current leads voltage), and resistive at resonance when X_L = X_C. Admittance Y = 1/Z = G + jB, where G is conductance and B is susceptance. Ohm's Law for AC: V = IZ, where V, I, and Z are all complex (phasor) quantities."
+    },
+    {
+      "page": 4,
+      "section": "RLC Series and Parallel Circuits",
+      "content": "In a series RLC circuit, the same current flows through R, L, and C. The total impedance is Z = R + j(ωL - 1/(ωC)). Current I = V/Z, where V is the source voltage phasor. The voltage across each element: V_R = IR (in phase with I), V_L = jωLI (leads I by 90°), V_C = I/(jωC) = -jI/(ωC) (lags I by 90°). By KVL: V = V_R + V_L + V_C. The power factor cos φ = R/|Z| indicates how effectively power is used. Real power P = VI cos φ (in Watts), reactive power Q = VI sin φ (in VAR), apparent power S = VI (in VA). The power triangle relates these: S² = P² + Q². In a parallel RLC circuit, the same voltage appears across all elements. Total admittance Y = 1/R + j(ωC - 1/(ωL)). Current from each branch: I_R = V/R, I_L = V/(jωL), I_C = jωCV. By KCL: I = I_R + I_L + I_C. Quality factor Q = ω₀L/R = 1/(ω₀CR) measures the sharpness of frequency response. High Q means narrow bandwidth and sharp resonance."
+    },
+    {
+      "page": 5,
+      "section": "Resonance and Power Factor",
+      "content": "Resonance occurs when the inductive reactance equals the capacitive reactance: X_L = X_C, i.e., ωL = 1/(ωC). The resonant frequency is f₀ = 1/(2π√(LC)). At resonance in a series RLC circuit: impedance is minimum Z = R (purely resistive), current is maximum I = V/R, voltage across L and C can be much larger than the source voltage (voltage magnification = Q = ω₀L/R), and the power factor is unity (cos φ = 1). The bandwidth BW = f₀/Q = R/(2πL), and the half-power frequencies are f₁ = f₀ - BW/2 and f₂ = f₀ + BW/2 where current drops to I_max/√2. In parallel resonance, impedance is maximum and current is minimum — this is used in tuned amplifiers and filters. Power factor correction is crucial in industrial applications. A lagging power factor (inductive load like motors) means higher current for the same real power, increasing losses. Capacitor banks are connected in parallel to improve power factor toward unity. For example, a motor drawing 10kW at power factor 0.6 lagging requires S = P/cos φ = 16.67 kVA. By adding capacitors to improve to 0.95, S drops to 10.53 kVA, reducing current and I²R losses significantly."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ee_unit3",
+  "title": "Electrical Engineering — Unit 3: Transformers & Machines",
+  "subject": "Electrical Engineering",
+  "unit": 3,
+  "topics": ["Transformer Principle", "Transformer Construction", "EMF Equation", "Turns Ratio", "Transformer Losses", "Efficiency"],
+  "pages": [
+    {
+      "page": 1,
+      "section": "Transformer Working Principle",
+      "content": "A transformer is a static electrical device that transfers electrical energy between two or more circuits through electromagnetic induction. It works on the principle of Faraday's Law of Electromagnetic Induction: when a changing magnetic flux links a coil, an EMF is induced in that coil proportional to the rate of change of flux. e = -N(dΦ/dt), where N is the number of turns and dΦ/dt is the rate of change of magnetic flux. A transformer consists of two windings — primary and secondary — wound on a common magnetic core. When an AC voltage is applied to the primary winding, it creates an alternating magnetic flux in the core. This changing flux links the secondary winding and induces an EMF in it by mutual induction. The mutual inductance M between the windings determines the coupling: M = k√(L₁L₂), where k is the coupling coefficient (ideally k = 1). An ideal transformer has no losses, infinite permeability core, and zero winding resistance. Transformers only work with AC; a steady DC creates constant flux with zero dΦ/dt, so no EMF is induced in the secondary."
+    },
+    {
+      "page": 2,
+      "section": "Transformer Construction",
+      "content": "Transformers are classified by core construction into two main types: core type and shell type. In a core-type transformer, the windings surround the core limbs. The primary and secondary windings are placed on separate limbs (or split between both limbs for better coupling). The core is made of laminated silicon steel sheets (0.35-0.5mm thick) to reduce eddy current losses, with each lamination insulated by a thin oxide layer or varnish. In a shell-type transformer, the core surrounds the windings. Both windings are placed on the central limb, sandwiched between outer limbs that provide the return path for flux. Shell type provides better mechanical support and protection for windings. The core material is grain-oriented silicon steel (CRGO — Cold Rolled Grain Oriented) with high permeability and low hysteresis loss. The windings are made of copper (or sometimes aluminum) conductors insulated with enamel, paper, or varnish. For cooling, small transformers use natural air cooling, while large power transformers use oil-immersed cooling with radiators and fans. Transformer oil (mineral oil) provides both insulation and cooling, with a breakdown voltage of about 30kV/cm."
+    },
+    {
+      "page": 3,
+      "section": "EMF Equation of Transformer",
+      "content": "The EMF equation relates the induced voltage to the core flux, frequency, and number of turns. When a sinusoidal voltage is applied, the flux in the core is Φ = Φm sin(ωt), where Φm is the maximum flux. The induced EMF in a coil with N turns is e = -N(dΦ/dt) = -NΦmω cos(ωt). The RMS value of the induced EMF is E = 4.44 × f × N × Φm, where f is the frequency in Hz, N is the number of turns, and Φm is the maximum flux in Weber. This is the fundamental EMF equation of a transformer. For the primary: E₁ = 4.44fN₁Φm, and for the secondary: E₂ = 4.44fN₂Φm. The voltage ratio equals the turns ratio: E₁/E₂ = N₁/N₂ = a (turns ratio). For example, a transformer with N₁ = 500 turns, N₂ = 50 turns, f = 50 Hz, and Φm = 0.06 Wb has: E₁ = 4.44 × 50 × 500 × 0.06 = 6660V, E₂ = 4.44 × 50 × 50 × 0.06 = 666V, and turns ratio a = 500/50 = 10. The primary EMF and applied voltage are approximately equal in a well-designed transformer: V₁ ≈ E₁."
+    },
+    {
+      "page": 4,
+      "section": "Turns Ratio and Voltage-Current Relationship",
+      "content": "The turns ratio a = N₁/N₂ is the fundamental parameter of a transformer. A step-up transformer has a < 1 (N₂ > N₁), increasing voltage at the secondary. A step-down transformer has a > 1 (N₁ > N₂), decreasing voltage. In an ideal transformer, power is conserved: V₁I₁ = V₂I₂ (neglecting losses), so the current ratio is inverse of the voltage ratio: I₁/I₂ = N₂/N₁ = 1/a. When voltage is stepped up, current is stepped down proportionally. Impedance transformation: a load impedance Z_L connected to the secondary appears as Z_L' = a²Z_L when referred to the primary side. This is crucial for impedance matching in audio and communication circuits. An auto-transformer uses a single winding with a tap, sharing part of the winding between primary and secondary. It is more efficient and smaller than a two-winding transformer for small voltage ratios, but provides no electrical isolation. The voltage regulation of a transformer is defined as: %Regulation = ((V₂_no-load - V₂_full-load) / V₂_full-load) × 100%. Good transformers have regulation below 5%."
+    },
+    {
+      "page": 5,
+      "section": "Transformer Losses",
+      "content": "Transformer losses reduce efficiency and cause heating. They are classified into two categories: copper losses and iron (core) losses. Copper losses (I²R losses) occur due to the resistance of primary and secondary windings. P_cu = I₁²R₁ + I₂²R₂, where R₁ and R₂ are winding resistances. Copper losses vary with the square of the load current — they are maximum at full load and zero at no load. Iron losses (core losses) occur in the magnetic core and have two components: (1) Hysteresis loss P_h = η × B_max^1.6 × f × V_core (Steinmetz equation), caused by the energy required to magnetize and demagnetize the core material every cycle. It depends on the area of the B-H hysteresis loop. Using silicon steel (3-5% Si) reduces hysteresis loss. (2) Eddy current loss P_e = K_e × B_max² × f² × t² × V_core, caused by circulating currents induced in the core by the changing flux. Using laminated core (thin sheets) reduces eddy current paths and losses. Iron losses are approximately constant at all loads (since flux is constant) and are also called constant losses. They are measured by the open-circuit (no-load) test."
+    },
+    {
+      "page": 6,
+      "section": "Transformer Efficiency and Types",
+      "content": "Transformer efficiency η = (Output Power / Input Power) × 100% = Output / (Output + Losses). η = (V₂I₂ cos φ₂) / (V₂I₂ cos φ₂ + P_iron + P_copper). For a transformer with rated output P_rated at fraction x of full load: η = (x × P_rated × cos φ) / (x × P_rated × cos φ + P_iron + x² × P_cu_fl). Maximum efficiency occurs when copper losses equal iron losses: x² × P_cu_fl = P_iron, giving x = √(P_iron / P_cu_fl). At this condition, the load fraction for maximum efficiency can be found. For example, if iron losses = 200W and full-load copper losses = 800W, maximum efficiency occurs at x = √(200/800) = 0.5 or 50% load. Large power transformers achieve efficiencies of 98-99%. Types of transformers include: Step-up transformers used in power generation (11kV to 132kV or higher), step-down transformers used in distribution (11kV to 415V/240V), instrument transformers (Current Transformers for measuring high currents, Potential Transformers for measuring high voltages), isolation transformers (1:1 ratio for safety), and three-phase transformers for three-phase power systems using star (Y) or delta (Δ) connections."
+    }
+  ]
+}
